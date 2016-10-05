@@ -1,3 +1,3 @@
-**Gial:**
+**GOal:**
 
-**Pro**
+**Status:**

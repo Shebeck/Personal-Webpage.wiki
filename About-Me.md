@@ -1,3 +1,3 @@
-**GOal:**
+**Goal:**
 
 **Status:**
